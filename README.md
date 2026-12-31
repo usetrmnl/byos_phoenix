@@ -1,5 +1,8 @@
 # TRMNL BYOS (Bring-Your-Own-Server) - Phoenix
 
+> [!WARNING]
+> This project is no longer maintained. For a self-hosted server that is, see the [BYOS guide](https://docs.trmnl.com/go/diy/byos).
+
 This is a standalone ["bring-your-own-server"](https://docs.usetrmnl.com/go/diy/byos) for [TRMNL](https://usetrmnl.com/) devices.
 
 Whether you have official TRMNL hardware or have [built your own](https://docs.usetrmnl.com/go/diy/byod), you can re-flash [the firmware](https://github.com/usetrmnl/firmware) and point at a self-hosted server like this one.
